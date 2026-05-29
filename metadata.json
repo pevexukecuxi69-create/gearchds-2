@@ -1,0 +1,6 @@
+{
+  "name": "GeArch",
+  "description": "Премиальная гибкая керамика GeArch 2026 — инновационный материал для фасадов и интерьеров.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
